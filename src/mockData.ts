@@ -1,0 +1,6 @@
+import type{Team,Channel,Member}from './logic';
+export const mockOrganizer='organizer@example.com';
+export const mockTeams:Team[]=[{id:'team-alpha',displayName:'Test Team Alpha'},{id:'team-beta',displayName:'Test Team Beta'}];
+export const mockChannels:Record<string,Channel[]>={'team-alpha':[{id:'general',displayName:'General',membershipType:'standard'},{id:'planning',displayName:'Planning',membershipType:'standard'}],'team-beta':[{id:'general-b',displayName:'General',membershipType:'standard'}]};
+export const mockMembers:Record<string,Member[]>={'team-alpha':[{userId:'o1',displayName:'Owner One',email:'owner1@example.com',roles:['owner']},{userId:'o2',displayName:'Owner Two',email:'owner2@example.com',roles:['owner']},{userId:'m1',displayName:'Member One',email:'member1@example.com',roles:[]},{userId:'m2',displayName:'Member Two',email:'member2@example.com',roles:[]}],'team-beta':[{userId:'o3',displayName:'Beta Owner',email:'betaowner@example.com',roles:['owner']},{userId:'m3',displayName:'Beta Member',email:'betamember@example.com',roles:[]}]};
+export const mockOptouts:Record<string,string[]>={'team-alpha/general':['member2@example.com'],'team-alpha/planning':['member1@example.com'],'team-beta/general-b':[]};
