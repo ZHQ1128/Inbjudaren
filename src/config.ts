@@ -4,7 +4,7 @@ export const ALLOW_MOCK_APPLY = import.meta.env.VITE_ALLOW_MOCK_APPLY === 'true'
 // ======== Dev1 Environment ======== 
 export const SHAREPOINT_SITE_ID = "ssgsedev1.sharepoint.com,3cfaf05e-739b-484b-9556-2589e22960bd,c0a76c25-124c-427e-88f4-4b7f2ffe30a6";
 export const LIST_ID = '3269fb41-ed00-4e5f-8d4a-1c1439ded9f5';
-const FORM = 'https://ssgsedev1.sharepoint.com/sites/Inbjudaren/_layouts/15/listform.aspx?PageType=8&ListId=%7BDC93BEEB-97A2-49D4-A74B-B40D86A0A80C%7D&RootFolder=%2Fsites%2FInbjudaren%2FLists%2FPreferences&Source=https%3A%2F%2Fssgsedev1.sharepoint.com%2Fsites%2FInbjudaren%2FLists%2FPreferences%2FAllItems.aspx%3Fviewpath%3D%252Fsites%252FInbjudaren%252FLists%252FPreferences%252FAllItems%252Easpx&ContentTypeId=0x010038FB26B9C49A934D9DEB942FB3A06AA0003A2B39FADFCBC245930E4053015E76C2';
+const FORM = 'https://ssgsedev1.sharepoint.com/sites/Inbjudaren/_layouts/15/listform.aspx?PageType=8&ListId=%7B3269FB41-ED00-4E5F-8D4A-1C1439DED9F5%7D&RootFolder=&Source=https%3A%2F%2Fssgsedev1.sharepoint.com%2Fsites%2FInbjudaren%2FLists%2FUnsubscription%2FAllItems.aspx&ContentTypeId=0x0100269F007500CFEC45B46DE58CBDB0AD7D0002CB35DE1D2EBD459C0866AD7E6D2EBA';
 // ======== Sweden Environment ======== 
 //export const SHAREPOINT_SITE_ID = "YOUR_ACTUAL_SITE_ID";
 //export const LIST_ID = '9C0D8A2D-5A67-4213-848F-A282D9382342';
