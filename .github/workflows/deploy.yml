@@ -23,10 +23,18 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      ### ==== Mock mode ==== ###
+      #- run: npm run build
+      #  env:
+      #    VITE_MOCK_MODE: 'true'
+      #    VITE_ALLOW_MOCK_APPLY: 'false'
+      ###===== Test/Production mode ==== ###
       - run: npm run build
         env:
-          VITE_MOCK_MODE: 'true'
+          VITE_MOCK_MODE: 'false'
           VITE_ALLOW_MOCK_APPLY: 'false'
+          VITE_CLIENT_ID: ${{ vars.VITE_CLIENT_ID }}
+          VITE_TENANT_ID: ${{ vars.VITE_TENANT_ID }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
